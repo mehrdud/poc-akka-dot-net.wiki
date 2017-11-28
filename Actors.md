@@ -11,8 +11,9 @@ Like in an economic organization, actors naturally form hierarchies. Actor Model
 
 The Actor Model provides a higher level of abstraction for writing concurrent and distributed systems. It alleviates the developer from having to deal with explicit locking and thread management, making it easier to write correct concurrent and parallel systems.
 
-Actor models provide a context
+![ErrorKernel](http://getakka.net/images/ErrorKernel.png)
 
+Actor models provide a context regardless of implementation strategy. The rest is handled via configuratio
 
 
 Messages: immutable 
