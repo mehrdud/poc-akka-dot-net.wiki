@@ -1,17 +1,18 @@
-Akka.NET
+## What is Akka.Net
+
+Akka.NET helps you build reliable applications which make use of multiple processor cores in one machine ("scaling up") or distributed across a computer network ("scaling out").
+
+Akka allows you to focus on meeting business needs instead of writing low-level code to provide reliable behavior, fault tolerance, and high performance.
+
+* Multi-threaded behavior without the use of low-level concurrency constructs like atomics or locks. You do not even need to think about memory visibility issues.
+* Transparent remote communication between systems and their components. You do not need to write or maintain difficult networking code. It's all handled via configuration
+* A clustered, high-availability architecture that is elastic, scales in or out, on demand.
 
 Actor Model
 The Actor Model provides a higher level of abstraction for writing concurrent and distributed systems. It alleviates the developer from having to deal with explicit locking and thread management, making it easier to write correct concurrent and parallel systems.
 
 Actor models provide a context
-
-
-Image: actor_top_tree.png
-Actor structure:
-/: Root guardian
-/system: system guardian... don't touch it!
-/user: the guardian. This is the parent actor for all user created actors. 
-
+ 
 Messages: immutable
 
 Actors
