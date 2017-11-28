@@ -8,16 +8,9 @@ Akka allows you to focus on meeting business needs instead of writing low-level 
 * Transparent remote communication between systems and their components. You do not need to write or maintain difficult networking code. It's all handled via configuration
 * A clustered, high-availability architecture that is elastic, scales in or out, on demand.
   
-| **Simple Concurrency & Distribution** Asynchronous and Distributed by design. High-level abstractions like Actors and FSM.  | **High Performance** 50 million msg/sec on a single machine. Small memory footprint; ~2.5 million actors per GB of heap. | 
-| Resilient by Design  Write systems that self-heal. Remote and/or local supervisor hierarchies. | High Performance 50 million msg/sec on a single machine. Small memory footprint; ~2.5 million actors per GB of heap. | 
-
-
-
-Elastic & Decentralized
-Adaptive load balancing, routing, partitioning and configuration-driven remoting.
-
-Extensible
-Use Akka.NET Extensions to adapt Akka to fit your needs.
-
-Open Source
-Akka.NET is released under the Apache 2 license
++ **Simple Concurrency & Distribution**:  Asynchronous and Distributed by design. High-level abstractions like Actors and FSM.
++ **High Performance**: 50 million msg/sec on a single machine. Small memory footprint; ~2.5 million actors per GB of heap.
++ **Resilient by Design**: Write systems that self-heal. Remote and/or local supervisor hierarchies.
++ **Elastic & Decentralized**: Adaptive load balancing, routing, partitioning and configuration-driven remoting.
++ **Extensible**: Use Akka.NET Extensions to adapt Akka to fit your needs.
++ **Open Source**: Akka.NET is released under the Apache 2 license
