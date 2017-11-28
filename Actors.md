@@ -7,10 +7,9 @@ Actor models provide a context
 
 Messages: immutable 
 
+## Actor structure:
+
 ![Actors Structure](https://raw.githubusercontent.com/mehrdud/poc-akka-dot-net/master/images/actor_top_tree.png)
-
-
-Actor structure:
-/: Root guardian
-/system: system guardian... don't touch it!
-/user: the guardian. This is the parent actor for all user created actors. 
+* /: Root guardian
+* /system: system guardian... don't touch it!
+* /user: the guardian. This is the parent actor for all user created actors. 
