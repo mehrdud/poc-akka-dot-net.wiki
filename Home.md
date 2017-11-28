@@ -7,7 +7,8 @@ Akka allows you to focus on meeting business needs instead of writing low-level 
 * Multi-threaded behavior without the use of low-level concurrency constructs like atomics or locks. You do not even need to think about memory visibility issues.
 * Transparent remote communication between systems and their components. You do not need to write or maintain difficult networking code. It's all handled via configuration
 * A clustered, high-availability architecture that is elastic, scales in or out, on demand.
-  
+
+## What does Akka give me?  
 + **Simple Concurrency & Distribution**:  Asynchronous and Distributed by design. High-level abstractions like Actors and FSM.
 + **High Performance**: 50 million msg/sec on a single machine. Small memory footprint; ~2.5 million actors per GB of heap.
 + **Resilient by Design**: Write systems that self-heal. Remote and/or local supervisor hierarchies.
