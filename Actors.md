@@ -9,11 +9,9 @@ Actors were defined in the 1973 and follow stringent form of object oriented con
 ## Actor Model
 Like in an economic organization, actors naturally form hierarchies. Actor Model defines the hierarchy
 
-The Actor Model provides a higher level of abstraction for writing concurrent and distributed systems. It alleviates the developer from having to deal with explicit locking and thread management, making it easier to write correct concurrent and parallel systems.
+The Actor Model provides a higher level of abstraction for writing concurrent and distributed systems. It alleviates the developer from having to deal with explicit locking and thread management, making it easier to write correct concurrent and parallel systems. 
 
-![ErrorKernel](http://getakka.net/images/ErrorKernel.png)
-
-Actor models provide a context regardless of implementation strategy. The rest is handled via configuratio
+Actor models provide a context regardless of implementation strategy. The rest is handled via configuration
 
 
 Messages: immutable 
@@ -34,7 +32,7 @@ Options about how to handle failure:
 * An important actor, might need to sustain its state and create a new actor for each request. This is called "Error Kernel Pattern" from Erlang
 * If one actor depends on another actor for carrying out its duty, it should watch that other actor's liveness and act upon receiving a termination notice. Not same as supervision
 
-
+![ErrorKernel](http://getakka.net/images/ErrorKernel.png)
 
 ## Actors bets practices
 Actors should be nice co-workers...no development without design 	
