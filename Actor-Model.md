@@ -19,6 +19,9 @@ An actor is a container for State, Behavior, a Mailbox, Children and a Superviso
 Actors were defined in the 1973 and follow stringent form of object oriented concepts. The quintessential feature of actor systems is that tasks are split up and delegated until they become small enough to be handled in one piece. 
 
 ## Actor Model
+Acotrs are the atomised level of functionality
+This is how we build in resilience
+
 Like in an economic organization, actors naturally form hierarchies. Actor Model defines the hierarchy
 
 The Actor Model provides a higher level of abstraction for writing concurrent and distributed systems. It alleviates the developer from having to deal with explicit locking and thread management, making it easier to write correct concurrent and parallel systems. 
