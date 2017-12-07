@@ -21,6 +21,7 @@ Actors were defined in the 1973 and follow stringent form of object oriented con
 ## Actor Model
 Acotrs are the atomised level of functionality
 This is how we build in resilience
+Location transparency... you don't need to know where on the network your actor is deployed
 
 Like in an economic organization, actors naturally form hierarchies. Actor Model defines the hierarchy
 
