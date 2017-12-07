@@ -35,6 +35,7 @@ The Actor Model provides a higher level of abstraction for writing concurrent an
 
 Actor models provide a context regardless of implementation strategy. The rest is handled via configuration
 
+[Reactive Manifesto](http://reactivemanifesto.org/)
 
 Messages: immutable 
 
