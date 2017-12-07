@@ -1,6 +1,6 @@
 ## Actors
 
-Actor is the fundamental unit of functionality. A micro-process with a mailbox
+Actor is the fundamental unit of functionality and encapsulates state and behaviour. A micro-process with a mailbox!
 
 An actor can
 * Send immutable messages
@@ -14,15 +14,7 @@ Actors are:
 * Cheap: 2.5 million actors per GB of RAM
 * Lazy: If there is no work, they won't do any work
 * Scalable
-* Excellent at paralelising long running tasks 
-
-# More details
-
-Actors are objects which encapsulate state and behavior, they communicate exclusively by exchanging messages which are placed into the recipient's mailbox. 
-
-An actor is a container for State, Behavior, a Mailbox, Children and a Supervisor Strategy.
-
-Actors were defined in the 1973 and follow stringent form of object oriented concepts. The quintessential feature of actor systems is that tasks are split up and delegated until they become small enough to be handled in one piece. 
+* Excellent at paralelising long running tasks
 
 ## Actor Model
 Acotrs are the atomised level of functionality
