@@ -9,6 +9,11 @@ An actor can
 * Create other actors... actors live in hiarchies
 * Change behaviou
 
+Actors are:
+* Cheap
+* Lazy
+* Scalable
+* Excellent at paralelising long running tasks 
 
 # More details
 
