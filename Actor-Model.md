@@ -4,6 +4,7 @@ Actor is the fundamental unit of functionality. A micro-process with a mailbox
 
 An actor can
 * Send immutable messages
+
       > myActorRef.Tell("This is my message");
 
 * Create other actors... actors live in hiarchies
