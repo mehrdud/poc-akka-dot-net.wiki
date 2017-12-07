@@ -10,8 +10,8 @@ An actor can
 * Change behaviou
 
 Actors are:
-* Cheap
-* Lazy
+* Cheap: 2.5 million actors per GB of RAM
+* Lazy: If there is no work, they won't do any work
 * Scalable
 * Excellent at paralelising long running tasks 
 
